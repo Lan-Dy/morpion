@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="assets/css/custom-morpion.css" rel="stylesheet">
+    <title>morpion javascript</title>
+</head>
+
+<body>
+    <div class="table-container">
+        <hr>
+        <h1>MORPION</h1>
+        <hr>
+        <div class="score">
+            <div class="score">joueur X : <span id="scoreX">0</span></div>
+            <div class="score">joueur O : <span id="scoreO">0</span></div>
+        </div>
+        <table id="board">
+            <tr>
+                <td class="cell" id="case1"></td>
+                <td class="cell" id="case2"></td>
+                <td class="cell" id="case3"></td>
+            </tr>
+            <tr>
+                <td class="cell" id="case4"></td>
+                <td class="cell" id="case5"></td>
+                <td class="cell" id="case6"></td>
+            </tr>
+            <tr>
+                <td class="cell" id="case7"></td>
+                <td class="cell" id="case8"></td>
+                <td class="cell" id="case9"></td>
+            </tr>
+        </table>
+
+        <div class="btn-group">
+            <button id="btn-next" onclick="initGame()">remettre à 0</button>
+            <button id="btn-reset" onclick="resetAll()">continuer</button>
+        </div>
+    </div>
+    <script src="assets/javascript/javascript-morpion.js"></script>
+</body>
+
+</html>
